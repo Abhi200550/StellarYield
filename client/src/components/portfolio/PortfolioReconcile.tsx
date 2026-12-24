@@ -1,6 +1,6 @@
 import React from 'react';
 import './PortfolioReconcile.css';
-import type { ReconcileRow } from '../../../server/src/services/portfolioReconcileService';
+import type { ReconcileRow } from '../../../../server/src/services/portfolioReconcileService';
 
 type Props = { rows: ReconcileRow[] };
 

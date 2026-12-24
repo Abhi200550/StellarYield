@@ -27,3 +27,8 @@ frontend-build.log
 
 # ── Runtime data ─────────────────────────────────────────────────────────────
 server/audit-logs/
+
+# Local settings and shared configuration templates
+.env
+.env.*
+!.env.example

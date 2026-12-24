@@ -125,7 +125,7 @@ export default function PnLChart() {
   }
 
   // Complete no-data state: no deposits and no snapshots
-  if (hasNoData(pnlData)) {
+  if (!pnlData || hasNoData(pnlData)) {
     return (
       <div className="glass-panel p-8 text-center">
         <DollarSign className="mx-auto mb-4 text-gray-400" size={48} />

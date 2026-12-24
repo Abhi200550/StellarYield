@@ -14,7 +14,7 @@ import {
   distributeAmount,
   normalizeWeights,
 } from "./portfolioUtils";
-import RebalancePreview from "./RebalancePreview";
+import RebalancePreview from "./RebalancePreview.tsx";
 
 export interface PortfolioBuilderProps {
   walletAddress: string | null;
